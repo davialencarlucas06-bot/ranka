@@ -1,0 +1,65 @@
+
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>RANKA | Futebol entre amigos</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <div class="logo">RANKA<span>.</span></div>
+  <p>FUTEBOL ENTRE AMIGOS</p>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="tag">⚽ NOSSO FUTEBOL</span>
+    <h1>O próximo jogo<br>começa aqui.</h1>
+    <p>Organize os rachões, escolha o local e reúna os parceiros.</p>
+  </section>
+
+  <section class="form-card">
+    <h2 id="formTitle">Marcar uma ranka</h2>
+
+    <form id="rankaForm">
+      <input type="hidden" id="editId">
+
+      <label>Nome da partida</label>
+      <input id="nome" type="text" placeholder="Ex: Ranka de sábado" required>
+
+      <label>Data</label>
+      <input id="data" type="date" required>
+
+      <label>Horário</label>
+      <input id="hora" type="time" required>
+
+      <label>Local da partida</label>
+      <input id="local" type="text" placeholder="Ex: Campo do bairro" required>
+
+      <button type="submit" id="saveButton">CONFIRMAR RANKA</button>
+    </form>
+  </section>
+
+  <section class="games">
+    <div class="section-title">
+      <div>
+        <span class="tag">AGENDA</span>
+        <h2>Próximas rankas</h2>
+      </div>
+      <span class="counter" id="total">0 jogos</span>
+    </div>
+
+    <div id="lista"></div>
+  </section>
+</main>
+
+<footer>
+  RANKA © 2026 — FEITO PARA OS PARCEIROS.
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
