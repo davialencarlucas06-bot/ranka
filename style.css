@@ -1,0 +1,199 @@
+
+@import url('https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700;800&family=Inter:wght@400;500;600;700&display=swap');
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #090d0b;
+  color: white;
+  font-family: 'Inter', sans-serif;
+}
+
+header {
+  padding: 25px 8%;
+  border-bottom: 1px solid #202a23;
+}
+
+.logo {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 35px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.logo span {
+  color: #62e58a;
+}
+
+header p {
+  color: #829187;
+  font-size: 10px;
+  letter-spacing: 3px;
+}
+
+main {
+  max-width: 850px;
+  margin: auto;
+  padding: 35px 20px;
+}
+
+.hero {
+  padding: 35px 0;
+}
+
+.tag {
+  color: #62e58a;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+.hero h1 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: clamp(48px, 9vw, 75px);
+  line-height: .95;
+  margin: 20px 0;
+  text-transform: uppercase;
+}
+
+.hero p {
+  color: #929d95;
+  line-height: 1.6;
+}
+
+.form-card {
+  background: #121a15;
+  border: 1px solid #27352b;
+  padding: 25px;
+  border-radius: 16px;
+}
+
+.form-card h2,
+.games h2 {
+  font-family: 'Barlow Condensed', sans-serif;
+  font-size: 29px;
+  margin-bottom: 22px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+label {
+  font-size: 12px;
+  color: #aeb9b0;
+  margin-top: 5px;
+}
+
+input {
+  width: 100%;
+  padding: 15px;
+  border-radius: 9px;
+  border: 1px solid #304036;
+  background: #0b110d;
+  color: white;
+  outline: none;
+  font-size: 14px;
+}
+
+input:focus {
+  border-color: #62e58a;
+}
+
+button {
+  background: #62e58a;
+  color: #08120b;
+  padding: 16px;
+  border: none;
+  border-radius: 9px;
+  font-weight: 800;
+  cursor: pointer;
+  margin-top: 12px;
+}
+
+button:hover {
+  background: #8af3a8;
+}
+
+.games {
+  margin-top: 45px;
+}
+
+.section-title {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.counter {
+  color: #62e58a;
+  font-size: 12px;
+}
+
+.game {
+  background: #121a15;
+  border: 1px solid #27352b;
+  border-radius: 13px;
+  padding: 20px;
+  margin-bottom: 13px;
+}
+
+.game h3 {
+  font-size: 19px;
+  margin-bottom: 15px;
+}
+
+.game p {
+  color: #aab6ad;
+  font-size: 13px;
+  margin: 9px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.actions button {
+  flex: 1;
+  margin: 0;
+  padding: 12px;
+}
+
+.delete {
+  background: #e65353;
+  color: white;
+}
+
+.empty {
+  text-align: center;
+  color: #87948b;
+  padding: 30px;
+  border: 1px dashed #304036;
+  border-radius: 12px;
+}
+
+footer {
+  text-align: center;
+  color: #657168;
+  font-size: 10px;
+  letter-spacing: 2px;
+  padding: 35px 15px;
+}
+
+@media (max-width: 500px) {
+  main {
+    padding: 25px 15px;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+}
